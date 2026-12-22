@@ -18,7 +18,7 @@ modmenu-version = "22.0.0-rc.1"
 
 fabric-loom-version = "1.19.7"
 forge-plugin-version = "[7.0.17,8)"
-neoforge-plugin-version = "2.0.150"
+neoforge-plugin-version = "2.0.151"
 curse-version = "1.3.33"
 modrinth-version = "2.10.0"
 git-version-plugin-version = "5.2.0"
